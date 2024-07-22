@@ -26,3 +26,4 @@ touch file.txt(To create text file)
                    ~ cat
 
 
+
